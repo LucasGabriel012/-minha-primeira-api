@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    flex-direction: column;
+
+    background-image: url('city.svg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+header {
+    text-align: center;
+    padding: 1rem;
+    color: #1f1f1f;
+
+    h1 {
+        background-color: #67A2B1;
+        color: rgb(253, 255, 107);
+        width: 200px;
+        border-radius: 2rem;
+        margin: auto;
+    }
+}
+
+main {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    .container { 
+        display: flex; 
+        flex-direction: column;
+        margin: 0 auto;
+        background-color: #2f7b90b3;
+        border-radius: 0.8rem;
+        color: #ffffff;
+
+        .inputArea {
+            display: flex;
+            padding: 2rem;
+            align-items: center;
+            justify-content: center;
+            gap: 0.8rem;
+        }
+
+        .inputBox {
+            display: flex;
+            flex-direction: column;
+            gap: 0.2rem;
+
+            label { font-weight: bold; }
+
+            input { 
+                padding: 0.8rem; 
+                outline: none; 
+                border: 1px solid black;
+                border-radius: 0.25rem;
+            }
+        }
+
+        .btnGroup{
+            display: flex;
+            align-self: end;
+
+            #btnBuscar { 
+                padding: 0.8rem 2rem;
+                background-color: rgb(46, 104, 137);
+                color: #fff;
+                border: 1px solid transparent;
+                border-radius: 0.25rem;
+                cursor: pointer;
+                transition: 0.25s ease-in-out;
+
+                &:hover { background-color: rgb(51, 121, 161); }
+            }
+        }
+
+        #resultado { padding: 2rem; }
+    }
+}
